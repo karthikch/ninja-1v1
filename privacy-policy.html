@@ -1,46 +1,55 @@
 # Privacy Policy for Ninja Clash Dual
 
 **Effective Date:** December 17, 2026  
-**Developer:** Karthik ("we", "us", or "our")  
-**Application:** Ninja 1v1 (`com.aura.ninja_clash_dual`)  
+**Developer:** Aura Mind  
+**Application:** Ninja Clash Dual 
 **Contact:** karthikceo@auramindapps.com
 
 ## 1. Overview
-This Privacy Policy explains how **Ninja Clash Dual** collects, uses, and protects information when you play our mobile game on iOS and Android. We are committed to minimizing data collection and protecting player privacy.
+This Privacy Policy explains how **Ninja Clash Dual** collects, uses, shares, and protects information when you play our mobile game on iOS and Android.
 
 ## 2. Information We Collect
-* **Anonymous Authentication Identifiers:** To enable real-time "Duel a Friend" multiplayer rooms, the app uses **Firebase Anonymous Authentication** to generate a temporary, random user ID (`uid`). We do not require your name, email address, phone number, or password to play.
-* **Multiplayer Room & Gameplay Data:** When you create or join a private duel room, we temporarily process room codes, chosen ninja display names, clan/weapon/jutsu loadouts, combat state packets (position, actions, health, chakra), and round scores via **Firebase Realtime Database**. This data is used solely to synchronize matches in real time and is automatically removed when players leave the room or the room closes.
-* **Local Device Storage:** Your customized ninja loadout, preferred clan, weapon, jutsus, and audio/haptic preferences are stored locally on your device.
-* **Diagnostics & Basic App Info:** Platform services (Apple App Store, Google Play, and Firebase) may automatically collect standard crash logs, device model, OS version, and app performance metrics to help us keep the game stable.
+* **Anonymous Authentication Identifiers:** To enable online "Duel a Friend" rooms and global leaderboards, the app uses **Firebase Anonymous Authentication** to generate a random user ID (`uid`). We do not require your real name, email address, phone number, or password to play.
+* **Username, Profile & Leaderboard Data:** When you customize your ninja and save a unique username, we store your chosen username (and a normalized lowercase key to prevent duplicates), selected clan, wins, losses, highest campaign stage, and update timestamp in **Firebase Realtime Database**.
+* **Multiplayer Room & Gameplay Data:** When you create or join a private duel room, we temporarily process room codes, display names, loadouts, combat state packets (position, actions, health, chakra), and round scores via **Firebase Realtime Database**. This data is used solely to synchronize matches in real time and is removed when players leave the room or the room closes.
+* **Advertising Data (Google AdMob):** We display banner and interstitial ads through **Google AdMob**. AdMob and its third-party advertising partners may automatically collect and process device identifiers (such as the Apple Identifier for Advertisers [IDFA] or Google Advertising ID [AAID]), IP address, coarse location, device model, OS version, and ad interaction data (impressions, clicks, and diagnostics) to serve, cap, measure, and—where permitted—personalize ads.
+* **Local Device Storage:** Your customized ninja loadout, preferred clan, weapon, slash trail color, jutsus, and audio/haptic preferences are stored locally on your device.
+* **Diagnostics & Crash Data:** Platform services (Apple App Store, Google Play, Firebase, and Google AdMob) may collect basic crash logs and performance metrics to help maintain app stability.
 
 ## 3. Third-Party Services
 Ninja Clash Dual uses the following third-party services, each governed by its own privacy policy:
-* **Google Firebase** (Authentication & Realtime Database) – [https://firebase.google.com/support/privacy](https://firebase.google.com/support/privacy)
-* *(If you enable ads in a future update, uncomment and keep this line:)* **Google AdMob** – [https://policies.google.com/privacy](https://policies.google.com/privacy)
+* **Google Firebase** (Authentication & Realtime Database) – https://firebase.google.com/support/privacy
+* **Google AdMob** (Advertising) – https://policies.google.com/privacy and https://support.google.com/admob/answer/6128543
 
 ## 4. How We Use Information
-We use the information described above strictly to:
+We use the information described above to:
 * Operate real-time 1v1 multiplayer duels and private invite-code rooms.
+* Maintain unique usernames, player rankings, and the leaderboard.
 * Save your local ninja customization settings on your device.
+* Display, limit the frequency of, and measure banner and interstitial advertisements.
 * Maintain game stability, prevent abuse, and improve combat performance.
 
-We do **not** sell, rent, or trade your personal information to third parties.
+We do **not** directly sell your personal information to third parties.
 
-## 5. Data Retention & Deletion
-* Multiplayer room data in Firebase Realtime Database is deleted automatically when the host/players exit the room or when a room closes.
-* Local game preferences and loadouts can be deleted at any time by clearing the app's storage or uninstalling the app from your device.
-* To request assistance regarding data associated with your usage, contact us at **karthikceo@auramindapps.com**.
+## 5. Advertising Choices & Consent
+* **Android:** You can reset or delete your Advertising ID or opt out of personalized ads in your device settings under *Settings → Google → Ads*.
+* **iOS:** You can manage ad tracking permissions under *Settings → Privacy & Security → Tracking* (and, where applicable, via any in-app consent prompt).
 
-## 6. Children's Privacy
-Ninja Clash Dual is a stylized arcade fighting game intended for a general audience. We do not knowingly collect personally identifiable information from children under 13 (or the applicable age in your jurisdiction). If you believe any personal data has been provided to us, please contact us so we can remove it promptly.
+## 6. Data Retention & Deletion
+* **In-App Profile Deletion:** You can permanently delete your leaderboard profile, win/loss record, highest stage, claimed unique username, and Firebase Anonymous Auth account at any time by tapping **DELETE PROFILE** inside the **Leaderboard & Rank** screen.
+* **Multiplayer Rooms:** Room data in Firebase Realtime Database is deleted when players exit the room or the room closes.
+* **Local Data:** Local game preferences and loadouts are reset upon profile deletion or when you clear app storage / uninstall the app.
+* For additional data requests, contact us at **[your-email@example.com]**.
 
-## 7. Security
-We rely on industry-standard encrypted connections (HTTPS/TLS) provided by Firebase to transmit multiplayer game state data.
+## 7. Children's Privacy
+Ninja Clash Dual is a stylized arcade fighting game intended for a general audience. We do not knowingly collect personally identifiable information from children under 13 (or the applicable minimum age in your jurisdiction). If you believe personal data has been provided to us, please contact us so we can remove it promptly.
 
-## 8. Changes to This Policy
-We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated effective date.
+## 8. Security
+We rely on encrypted connections (HTTPS/TLS) provided by Firebase and Google AdMob to transmit multiplayer, leaderboard, and advertising data.
 
-## 9. Contact Us
+## 9. Changes to This Policy
+We may update this Privacy Policy from time to time. Any updates will be posted on this page with a revised effective date.
+
+## 10. Contact Us
 If you have questions about this Privacy Policy, please contact:  
 **Email:** karthikceo@auramindapps.com
